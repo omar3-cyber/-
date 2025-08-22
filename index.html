@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Omar Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Skip link for accessibility -->
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <h1>Omar Nassar Albtoosh</h1>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main id="main">
+
+    <!-- ABOUT SECTION -->
+    <section id="about">
+      <h2>About Me</h2>
+      <img src="profile.jpg" alt="Profile picture of Omar Nassar Albtoosh" width="200" height="200">
+      <p>  
+        Hello! I am Omar Nassar Albtoosh, a passionate software engineer with strong skills in 
+        Python, C, and C++. I have experience in software development, databases, and system design. 
+        I hold a Bachelor's degree in Computer Engineering, graduating with distinction. 
+      </p>
+      <p>
+        Connect with me on 
+        <a href="https://www.linkedin.com/in/omar-albtoosh" target="_blank" rel="noopener">LinkedIn</a>.
+      </p>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <article class="card">
+          <h3>Project One</h3>
+          <p>A web application built with HTML, CSS, and JavaScript.</p>
+          <a href="#" class="btn">View Project</a>
+        </article>
+        <article class="card">
+          <h3>Project Two</h3>
+          <p>A Python-based data analysis tool with visualization features.</p>
+          <a href="#" class="btn">View Project</a>
+        </article>
+        <article class="card">
+          <h3>Project Three</h3>
+          <p>A mobile app prototype focused on user accessibility and design.</p>
+          <a href="#" class="btn">View Project</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form action="#" method="post">
+        <!-- Email -->
+        <label for="email">Email</label>
+        <input id="email" type="email" name="email" required placeholder="name@example.com">
+
+        <!-- Website -->
+        <label for="website">Website</label>
+        <input id="website" type="url" name="website" placeholder="https://example.com">
+
+        <!-- Phone -->
+        <label for="phone">Phone</label>
+        <input id="phone" type="tel" name="phone" pattern="^\+?\d{9,15}$" placeholder="+9627XXXXXXXX" required>
+
+        <!-- Date & Time -->
+        <label for="meet">Meeting Time</label>
+        <input id="meet" type="datetime-local" name="meet" required>
+
+        <!-- Select -->
+        <label for="role">Reason for Contact</label>
+        <select id="role" name="role" required>
+          <option value="">--Select--</option>
+          <option value="collaboration">Collaboration</option>
+          <option value="job">Job Offer</option>
+          <option value="question">Question</option>
+        </select>
+
+        <!-- Radio (fieldset + legend) -->
+        <fieldset>
+          <legend>Priority</legend>
+          <label><input type="radio" name="priority" value="low" required> Low</label>
+          <label><input type="radio" name="priority" value="normal"> Normal</label>
+          <label><input type="radio" name="priority" value="high"> High</label>
+        </fieldset>
+
+        <!-- Datalist -->
+        <label for="topic">Topic</label>
+        <input id="topic" name="topic" list="topics" placeholder="Choose or type">
+        <datalist id="topics">
+          <option value="Frontend">
+          <option value="Backend">
+          <option value="AI/ML">
+        </datalist>
+
+        <!-- Range + Output -->
+        <label for="budget">Budget (USD)</label>
+        <input id="budget" name="budget" type="range" min="0" max="5000" step="100"
+               oninput="budgetOut.value = this.value">
+        <output id="budgetOut">0</output>
+
+        <!-- Message -->
+        <label for="brief">Message</label>
+        <textarea id="brief" name="brief" required minlength="10" placeholder="Write your message here..."></textarea>
+
+        <!-- File -->
+        <label for="attach">Attach a file</label>
+        <input id="attach" name="attach" type="file" accept=".pdf,.doc,.docx,.png,.jpg">
+
+        <!-- Submit -->
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>&copy; 2025 Omar Nassar Albtoosh. All rights reserved.</p>
+    <p>
+      <a href="https://www.linkedin.com/in/omar-albtoosh" target="_blank" rel="noopener">
+        <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/linkedin.svg" 
+             alt="LinkedIn" width="24" height="24" 
+             style="vertical-align:middle; margin-right:5px;">
+        Connect on LinkedIn
+      </a>
+    </p>
+  </footer>
+</body>
+</html>
